@@ -36,3 +36,5 @@ Usage instructions will be added here.
 - Configured SSH authentication
 - Practised Linux package management
 - Practised file permissions
+
+{ Linux Practice Completed}
